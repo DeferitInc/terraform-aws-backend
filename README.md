@@ -1,4 +1,12 @@
+# ⚠️ THIS REPO IS ARCHIVED ⚠️
+
+Deferit previously used this module to configure DynamoDB locks for certain repos.
+
+We've since moved to native S3 locks, so this ancient fork is no longer required and has been archived.
+
+
 # terraform-aws-backend
+
 A Terraform module which enables you to create and manage your [Terraform AWS Backend resources](https://www.terraform.io/docs/backends/types/s3.html), _with terraform_ to achieve a best practice setup.
 
 More info on the aws (s3/dynamo) backend supported by this module is found here:
